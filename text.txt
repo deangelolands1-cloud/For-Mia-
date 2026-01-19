@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mia 💖 Be My Valentine</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 25px;
+      max-width: 500px;
+      margin: 30px auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .heart {
+      font-size: 3em;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .letter {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-top: 15px;
+    }
+
+    .gifts {
+      margin-top: 20px;
+      font-size: 1.1em;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 30px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff1f4a;
+      transform: scale(1.05);
+    }
+
+    #playSong {
+      background: #ffd6e0;
+      color: #ff1f4a;
+      margin-top: 20px;
+    }
+
+    #playSong:hover {
+      background: #ffb3c2;
+      transform: scale(1.05);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heart">❤️</div>
+
+  <h1>Mia, Will You Be My Valentine?</h1>
+
+  <div class="card">
+    <h2>💌 My Love Letter</h2>
+    <p class="letter">
+      Mia, I love you so much.<br>
+      I would do anything for you.<br>
+      You mean more to me than I can ever explain.
+      <br><br>
+      I hope me and you can have a future one day.<br>
+      But right now, I just want to ask you something special.
+      <br><br>
+      Will you be my Valentine, babyy? ❤️
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🎁 Just For You</h2>
+    <p class="gifts">
+      💐 Flowers made just for you<br>
+      🍫 Your favorite sweets<br>
+      🧸 Something cute to remind you of me<br>
+      💖 And all my love, always
+    </p>
+  </div>
+
+  <button onclick="alert('She said YES 💖💖💖')">
+    💘 Yes, I’ll Be Your Valentine 💘
+  </button>
+
+  <br>
+
+  <button id="playSong">💖 Play Our Love Song 💖</button>
+
+  <!-- Audio file -->
+  <audio id="song" src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"></audio>
+
+  <div class="footer">
+    Made with love, just for you 💕
+  </div>
+
+  <script>
+    const playButton = document.getElementById('playSong');
+    const audio = document.getElementById('song');
+
+    playButton.addEventListener('click', () => {
+      audio.play();
+      playButton.style.display = 'none'; // hide button after playing
+    });
+  </script>
+
+</body>
+</html>
